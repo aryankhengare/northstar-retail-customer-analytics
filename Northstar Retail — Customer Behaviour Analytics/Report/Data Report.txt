@@ -1,0 +1,37 @@
+# NSR-001 – Retail Sales Data Audit
+
+## Project Overview
+The aim of this project was to inspect and clean retail data and analyse sales performance using Python and SQL.
+
+**Tools:** Python, Pandas, MySQL
+
+## Data Cleaning
+Worked with four datasets: Customers, Orders, Products and Returns.
+
+Main issues identified:
+- Duplicate order and return records.
+- Missing dates and customer IDs.
+- Zero quantity and invalid discount values.
+- Inconsistent order status formatting.
+
+Used Pandas to clean the data, standardize dates and create validation flags for invalid records.
+
+## SQL Analysis
+Used MySQL to analyse sales, products and returns.
+
+### Key Findings
+- Cleaned 50,000 orders.
+- 36,418 valid delivered orders.
+- Total valid sales: ₹73.35 crore.
+- Average Order Value: ₹20,140.30.
+- Return rate: 5.42%.
+- May recorded the highest monthly sales.
+- February recorded the lowest monthly sales.
+- Product P0402 had the highest individual product sales.
+
+## Conclusion
+This project helped me understand the complete data cleaning process and how SQL can be used to find useful business insights from retail data.
+
+**Skills:** Python, Pandas, SQL, MySQL, Data Cleaning and Data Analysis.
+
+*This is an independent project using simulated retail data.*

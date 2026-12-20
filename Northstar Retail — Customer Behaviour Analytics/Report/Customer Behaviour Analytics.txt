@@ -1,0 +1,56 @@
+# NSR-004 – Customer Behaviour Analytics
+
+## Project Overview
+The objective of this project was to understand customer spending, purchasing frequency and repeat buying behaviour.
+
+**Tools:** Python, Pandas, MySQL, Power BI
+
+## Customer Analysis
+
+Analysed customer and order data using SQL.
+
+### Key Findings
+- Active customers: 9,891.
+- Repeat customers: 9,410.
+- Repeat purchase rate: 95.14%.
+- Average spending per active customer: ₹92,982.94.
+
+### Spending Classification
+- Low Value: 5,923 customers (59.90%).
+- Medium Value: 3,667 customers (37.08%).
+- High Value: 301 customers (3.04%).
+
+### Purchase Frequency
+- Frequent: 4,840.
+- Occasional: 4,570.
+- One-Time: 481.
+
+## Retention Analysis
+Compared customer purchases across two periods in 2025.
+
+- January–June: 8,950 customers.
+- July–December: 8,978 customers.
+- Customers purchasing in both periods: 8,037.
+- Half-year repeat-period rate: 89.80%.
+
+## Power BI Dashboard
+Created an interactive dashboard containing:
+- Customer overview and KPI cards.
+- Spending classification.
+- Purchase frequency.
+- Monthly sales trend.
+- City-wise customer distribution.
+- Slicers for customer segment, city and spending category.
+
+## Recommendations
+- Introduce offers to increase repeat purchases.
+- Focus on retaining frequent and high-spending customers.
+- Test targeted marketing campaigns.
+- Analyse more years of data for better sales and retention insights.
+
+## Conclusion
+This project helped me improve my SQL analysis skills and learn how to present customer insights through an interactive Power BI dashboard.
+
+**Skills:** SQL, MySQL, Python, Pandas, Power BI, DAX and Customer Analytics.
+
+*This is an independent project using simulated retail data.*
